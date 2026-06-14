@@ -1,5 +1,4 @@
-# 🌲 AI Forest: Your Claude Chats, Grown into a Living Forest
-
+# 🌲 AI Forest: Your Claude Chats, Grown into a Forest
 <div align="center">
 
 <img src="./assets/screenshot2.png" alt="AI Forest Interface" width="800" style="border-radius: 8px; margin-bottom: 20px;" />
