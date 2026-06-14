@@ -29,6 +29,15 @@ AI Forest is a Chrome extension that transforms your [Claude.ai](https://claude.
 
 Your forest becomes a visual map of your mind — everything you've learned, built, and explored with Claude, brought to life.
 
+## 🚀 Installation (No Build Required)
+
+1. Download the latest release ZIP from the [Releases](../../releases) page
+2. Unzip the folder
+3. Open Chrome and go to `chrome://extensions/`
+4. Enable **Developer Mode** (toggle in the top-right)
+5. Click **Load unpacked** and select the `claude-forest` folder
+6. Go to [claude.ai](https://claude.ai), open any chat, and click **🌲 AI Forest** in the sidebar!
+
 
 ## ✨ Features
 
@@ -53,16 +62,6 @@ Hovering over a tree **turns its leaves blue** and shows a tooltip with the conv
 - **No external servers.** All data is stored locally via `chrome.storage.local`
 - **No telemetry, no tracking.** The extension only reads your Claude.ai sidebar
 - Only the `storage` and `tabs` permissions are required
-
-
-## 🚀 Installation (No Build Required)
-
-1. Download the latest release ZIP from the [Releases](../../releases) page
-2. Unzip the folder
-3. Open Chrome and go to `chrome://extensions/`
-4. Enable **Developer Mode** (toggle in the top-right)
-5. Click **Load unpacked** and select the `claude-forest` folder
-6. Go to [claude.ai](https://claude.ai), open any chat, and click **🌲 AI Forest** in the sidebar!
 
 
 ## 🎮 Controls
