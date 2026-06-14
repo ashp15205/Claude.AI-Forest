@@ -1,26 +1,24 @@
-# 🌲 AI Forest — Your Claude Chats, Grown into a Living Forest
+# 🌲 AI Forest: Your Claude Chats, Grown into a Living Forest
 
 <div align="center">
 
-<img src="./assets/ui-screenshot.png" alt="AI Forest Interface" width="800" style="border-radius: 8px; margin-bottom: 20px;" />
+<img src="./assets/screenshot2.png" alt="AI Forest Interface" width="800" style="border-radius: 8px; margin-bottom: 20px;" />
 
-![AI Forest Banner](https://img.shields.io/badge/Chrome_Extension-Manifest_V3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+<br>
+<a href="https://www.buymeacoffee.com/ashishp05">
+  <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: auto !important;" target="_blank"></a>
 
 **Every conversation you've ever had with Claude becomes a tree in your own personal 3D forest.**
 
 </div>
 
----
 
 ## 🌿 What is AI Forest?
 
 AI Forest is a Chrome extension that transforms your [Claude.ai](https://claude.ai) chat history into a breathtaking, interactive 3D forest. Instead of an endless scroll of chat titles, you get a living, explorable world where every conversation is a low-poly pine tree — and trees grow **taller** the deeper your conversation went.
 
 <div align="center">
-  <img src="./assets/clean-screenshot.png" alt="Clean Forest Screenshot" width="700" style="border-radius: 8px; margin: 20px 0;" />
+  <img src="./assets/screenshot1.png" alt="Clean Forest Screenshot" width="700" style="border-radius: 8px; margin: 20px 0;" />
 </div>
 
 > Stop scrolling. See all your Claude chats at once — as a beautiful 3D forest.
