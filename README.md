@@ -30,11 +30,11 @@ Your forest becomes a visual map of your mind — everything you've learned, bui
 
 ## 🚀 Installation (No Build Required)
 
-1. Download the latest release ZIP from the [Releases](../../releases) page
-2. Unzip the folder
+1. Click the green **Code** button at the top of this repository and select **Download ZIP**
+2. Unzip the downloaded folder
 3. Open Chrome and go to `chrome://extensions/`
 4. Enable **Developer Mode** (toggle in the top-right)
-5. Click **Load unpacked** and select the `claude-forest` folder
+5. Click **Load unpacked** and select the unzipped `Claude.AI-Forest-main` folder
 6. Go to [claude.ai](https://claude.ai), open any chat, and click **🌲 AI Forest** in the sidebar!
 
 
