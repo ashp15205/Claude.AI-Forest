@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Forest</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="14" x2="12" y2="22" stroke="#5c4033" stroke-width="4" />
+          <line x1="10" y1="22" x2="14" y2="22" stroke="#5c4033" stroke-width="2" />
+          <path d="M12 2 L4 14 H20 Z" fill="#6abf4b" stroke="#2f5a25" stroke-width="1"/>
+          <line x1="9" y1="9" x2="15" y2="9" stroke="#2f5a25" stroke-width="2" />
+        </svg>
+      </div>
+      <div>
+        <h1>AI Forest</h1>
+        <p>Your Claude conversations, grown into a forest</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="num" id="p-trees" data-testid="popup-trees">0</div>
+        <div class="lbl">trees</div>
+      </div>
+      <div class="stat">
+        <div class="num" id="p-messages" data-testid="popup-messages">0</div>
+        <div class="lbl">messages</div>
+      </div>
+      <div class="stat">
+        <div class="num" id="p-species" data-testid="popup-species">0</div>
+        <div class="lbl">species</div>
+      </div>
+    </div>
+
+    <button id="btn-open" class="pixel-btn primary" data-testid="btn-open-forest">open forest</button>
+
+    <div class="toggle-row">
+      <label class="switch">
+        <input type="checkbox" id="enabled-toggle" data-testid="enabled-toggle" />
+        <span class="slider"></span>
+      </label>
+      <span class="toggle-label">show forest button on claude.ai</span>
+    </div>
+
+    <p class="footer">100% local · stored in chrome.storage</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

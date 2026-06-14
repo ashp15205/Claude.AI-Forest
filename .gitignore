@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+
+# MacOS
+.DS_Store
+
+# Notes
+# The 'dist/' folder is INTENTIONALLY NOT IGNORED here so that users 
+# downloading the ZIP directly from GitHub can run the extension instantly 
+# without needing to run 'npm install' or 'npm run build'.
