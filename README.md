@@ -79,7 +79,7 @@ Hovering over a tree **turns its leaves blue** and shows a tooltip with the conv
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/tukarampatil/claude-forest
+git clone https://github.com/ashp15205/AI-Forest
 cd claude-forest
 
 # 2. Install dependencies
